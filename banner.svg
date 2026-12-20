@@ -46,8 +46,8 @@
   <!-- text -->
   <text x="60" y="110" class="mono" font-size="20" fill="#2f6fe0">$ whoami</text>
   <text x="60" y="170" class="sans" font-size="54" font-weight="700" fill="#0b2a7a">Paulo Cesar</text>
-  <text x="60" y="215" class="mono" font-size="22" fill="#1d4fbf">Java &amp; Python Developer <tspan fill="#2f6fe0">→</tspan> Cybersecurity</text>
-  <rect x="584" y="197" width="12" height="24" fill="#2f6fe0"/>
+  <text x="60" y="215" class="mono" font-size="22" fill="#1d4fbf">Java &amp; Python Developer <tspan fill="#2f6fe0">→</tspan> Cybersecurity<tspan fill="#2f6fe0">▌</tspan></text>
+  
   <text x="60" y="255" class="mono" font-size="16" fill="#7a8bb8">PT · EN · ES</text>
 
   <!-- mascot -->

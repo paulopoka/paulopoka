@@ -11,7 +11,7 @@
 <a href="mailto:coentrosilvair@gmail.com"><img src="https://img.shields.io/badge/-Email-0B3C9C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/paulopoka"><img src="https://img.shields.io/badge/-GitHub-1D4FBF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<img src="https://img.shields.io/badge/Remote-friendly-1D4FBF?style=flat-square" alt="Remote friendly"/>
+<img src="https://img.shields.io/badge/Remote%20friendly-1D4FBF?style=flat-square" alt="Remote friendly"/>
 
 **Jump to:** [Learning path](#-security-learning-path) · [Stats](#-github-stats)
 
