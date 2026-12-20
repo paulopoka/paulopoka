@@ -8,6 +8,7 @@
 
 *I build things in Java and Python, automate boring workflows, and I'm now learning how to break (and defend) them.*
 
+<a href="https://www.linkedin.com/in/paulo-cesar-pinheiro-junior-2ba464419/"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="mailto:coentrosilvair@gmail.com"><img src="https://img.shields.io/badge/-Email-0B3C9C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 <a href="https://github.com/paulopoka"><img src="https://img.shields.io/badge/-GitHub-1D4FBF?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
